@@ -1,0 +1,70 @@
+entityDef weapon_usp
+{
+	"inherit"			"CSBasePistol"
+	"editor_usage"		"usp45"
+
+	"model"				"models/w_usp.mdl"
+	"model_view"		"models/v_usp.mdl"
+
+	"def_fireInfo"		"fireInfo_usp45_unsil"
+	"def_altFireInfo"	"fireInfo_usp45_sil"
+	"inv_name"			"USP .45"
+	"clipSize"			"12"
+	"ammoType"			"ammo_45acp"
+	"fireRate"			".15"
+	"semiAuto"			"1"
+	"ammoRequired" 		"1"
+	"animPrefix"	"onehand"
+
+	"altMode"		"1"
+	"act_modeOn"		"7"
+	"act_modeOff"		"15"
+
+	"crossMinDist"				"4"
+	"crossDeltaDist"			"4"
+	"accuracyDivisor"			"25"
+	"accuracyMovementPenalty"	"2.2"
+	"accuracyMultiplier"		"1"
+	"rangeModifier"				"0.79"
+	"penetrationPower"			"1.0"
+	"bulletStrength"			"0.625"
+	"multiplierShots"			"2.5"
+	"multiplierStrength"		"0.5"
+	"multiplierInaccuracy"		"0.5"
+
+	// Unsilenced
+	"act_draw"			"14"
+	"act_idle"			"8"
+	"act_fire"			"9,10,11"
+	"act_fireLast"		"12"
+	"act_reload"			"13"
+	"snd_fire"			"Weapon_USP.Single"
+
+	"hudSlot"		"1"
+	"hudSlotPos"	"0"
+	"weight"		"5"
+}
+
+entityDef projectile_usp45
+{
+	"inherit"	"projectile_bullet_base"
+	"damage"	"skill:plr_usp45_dmg"
+}
+
+entityDef fireInfo_usp45_unsil
+{
+	"def_onFire"	"projectile_usp45"
+	"model_flash"	"sprites/muzzleflash2.spr"
+}
+
+entityDef fireInfo_usp45_sil
+{
+	"def_onFire"	"projectile_usp45"
+	"model_flash"	"sprites/muzzleflash2.spr"
+	"act_draw"		"6"
+	"act_idle"		"0"
+	"act_reload"	"5"
+	"act_fire"		"1,2,3"
+	"act_fireLast"	"4"
+	"snd_fire"		"Weapon_USP.SilencedShot"
+}

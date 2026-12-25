@@ -1,0 +1,63 @@
+{
+	name nothing
+	funname n0things
+}
+{
+	name goose
+	funname ^2Goose
+}
+{
+	name marco
+	funname "]I[ M4RC0 ]I["
+	fav_primary_ct weapon_mp5
+	fav_primary_t weapon_mac10
+	fav_secondary_ct weapon_deagle
+	fav_secondary_t weapon_elite
+}
+{
+	name rich
+	funname "Rich"
+}
+{
+	name Getman
+}
+{
+	name pod
+	funname p0d
+}
+{
+	name leet
+	funname ^3l33t
+}
+{
+	name max
+	funname ^4Max^1well
+}
+{
+	name spike
+}
+{
+	name jub
+}
+{
+	name funkyboi
+}
+{
+	name error
+	funname ^1Error
+}
+{
+	name Shazbot
+}
+{
+	name BombGoBoom
+}
+{
+	name SgtMajor
+}
+{
+	name happy_camper
+}
+{
+	name DEViL
+}
